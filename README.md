@@ -120,3 +120,5 @@ Thus the unrestricted conjectures are equivalent. Very small bounded searches
 need not agree: with ceiling 6, seed 4 reaches `{1,2,4}`, whereas seed 3 reaches
 `{1,2,3,6}`. `tests/exact_representations.py` checks the displayed constructions
 using integer arithmetic.
+
+[October 2026 research sources and verification code](research/2026-10/README.md).
